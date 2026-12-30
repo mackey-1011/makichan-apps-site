@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>もふたま 攻略ガイド | 全120種・8系統・4段階進化の条件</title><meta name="description" content="もふたまの公式攻略ガイド。育て方で変わる進化分岐の考え方、8系統の最終進化の条件、放置成長（上限8時間）の活かし方。"><style>
+:root{--bg:#ffffff;--bg2:#f7f5fc;--card:#ffffff;--ink:#2b2440;--sub:#6b6480;--acc:#e07b00;--acc2:#3d8b37;--line:#e3ddf2;--head:#6d4fc2}
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+a{color:var(--head)}
+header{background:var(--bg2);text-align:center;padding:42px 16px 30px;border-bottom:3px solid var(--head)}
+header img{width:132px;height:132px;border-radius:28px;box-shadow:0 4px 18px rgba(80,60,160,.18)}
+h1{font-size:2rem;margin:14px 0 4px;letter-spacing:.02em;color:var(--ink)}
+.tag{color:var(--sub);margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 16px}
+.stat b{color:var(--head);font-size:1.25rem;display:block;line-height:1.3}
+.stat span{font-size:.8rem;color:var(--sub)}
+nav{position:sticky;top:0;background:rgba(255,255,255,.96);padding:10px;text-align:center;z-index:10;border-bottom:1px solid var(--line)}
+nav a{margin:0 10px;font-size:.92rem;text-decoration:none;font-weight:700;color:var(--head)}
+main{max-width:880px;margin:0 auto;padding:10px 18px 50px}
+section{margin-top:38px}
+h2{font-size:1.45rem;border-left:6px solid var(--head);padding-left:12px;margin-bottom:12px}
+h3{color:var(--acc);margin:20px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.shots img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.shots figcaption{text-align:center;color:var(--sub);font-size:.85rem;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:.94rem;border:1px solid var(--line)}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#efeafd;color:var(--head)}
+.tip{border-left:5px solid var(--acc2);background:#f2f8f0;padding:12px 16px;border-radius:0 12px 12px 0;margin:12px 0}
+ol li,ul li{margin:6px 0}
+.badge{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:1px 10px;font-size:.78rem;font-weight:700;margin-right:6px}
+footer{text-align:center;color:var(--sub);padding:26px 16px 40px;border-top:1px solid var(--line);font-size:.88rem}
+.note{color:var(--sub);font-size:.88rem}
+.crumb{max-width:880px;margin:0 auto;padding:14px 18px 0;font-size:.88rem;color:var(--sub)}
+</style></head>
+<body>
+<p class="crumb"><a href="../">← makichan アプリまとめ</a> ／ もふたま 攻略ガイド</p>
+<header><img src="icon.png" alt="もふたま 攻略ガイド アイコン"><h1>もふたま 攻略ガイド</h1><p class="tag">卵から育てる進化モンスター図鑑</p>
+<div class="stats"><div class="stat"><b>120種</b><span>モンスター</span></div><div class="stat"><b>8系統</b><span>進化の系統</span></div><div class="stat"><b>4段階</b><span>進化</span></div><div class="stat"><b>8時間</b><span>放置成長の上限</span></div></div><p class="note">Android版：クローズドテスト公開中 ／ iOS版：準備中</p></header>
+<main>
+<section><h2>遊び方</h2><div class="card">
+<p>卵から生まれた小さなモンスターを育てる、ドット絵の育成ゲームです。お世話は「ごはん・シャワー・なでる・遊ぶ・訓練・休む」。そのバランスで、<b>なつき度・清潔度・戦いの経験</b>が変わり、進化先が分岐します。</p>
+<p>進化は <b>卵 → 幼体 → 成長期 → 成体 → 最終進化</b> の4段階。進化条件は図鑑のヒントで確認できて、進化キャンセルで育て直しもできるので、詰みはありません。</p></div>
+<div class="shots">
+<figure><img src="shot_home.png" alt="お世話の画面"><figcaption>お部屋でお世話</figcaption></figure>
+<figure><img src="shot_battle.png" alt="バトルの画面"><figcaption>バトルでコインを稼ぐ</figcaption></figure>
+<figure><img src="shot_zukan.png" alt="図鑑の画面"><figcaption>図鑑を埋める楽しさ</figcaption></figure></div></section>
+
+<section><h2>育成攻略 ― 進化分岐の考え方</h2><div class="card">
+<h3>1. 進化は「やさしさ／ワイルド／お世話不足」で決まる</h3>
+<p>成長期への進化は、ワイルド（戦い寄りの数値）がやさしさより高いかどうかで分岐します。成体では、なつき・清潔が高いと回復型、勝利数とワイルドが高いと戦士型、清潔・なつきが低いと個性派（いたずら・毒型）に育ちます。狙う姿があるなら、進化の前に数値を寄せておきましょう。</p>
+<h3>2. 最終進化の条件は系統ごとに違う</h3>
+<p>レベル22以上が共通で、その先は系統ごとに「なつき100」「ワイルド100」「ボスに勝つ」「図鑑の発見数」「訓練回数」「勝利数」など、目標が変わります。図鑑のヒントで早めに確認するのがコツです。</p>
+<h3>3. 忙しい日は放置成長に任せる</h3>
+<p>アプリを閉じている間も経験値が少しずつ溜まります（上限8時間分）。1日10分ほどのお世話で、1週間ほどで最終進化を目指せるバランスなので、社会人の方でも無理なく進められます。</p>
+<h3>4. バトルのコインはお世話に回す</h3>
+<p>バトルで稼いだコインで、お世話アイテムやお部屋の模様替えアイテムを買えます。育成とバトルを回すほど、図鑑もお部屋も充実していきます。</p></div></section>
+
+<section><h2>8系統の進化例</h2>
+<table><tr><th>系統</th><th>幼体</th><th>最終進化の例</th><th>最終進化のカギ</th></tr>
+<tr><td>草もふ系</td><td>モフタネ</td><td>ハルゴロモ／モコジョウサイ／ホウシダイコウ</td><td>力を最大にする</td></tr>
+<tr><td>火元気系</td><td>ホクチビ</td><td>イロリボシ／スミショウグン／ススダイマル</td><td>ボスに勝つ</td></tr>
+<tr><td>水きれい系</td><td>シズクル</td><td>セイリュウスイ／タイバクフ／ドロヌマオー</td><td>図鑑をたくさん集める</td></tr>
+<tr><td>雷やんちゃ系</td><td>パチポ</td><td>ラクライバナ／ライジンコブシ</td><td>バトルに何度も勝つ</td></tr>
+<tr><td>岩がんこ系</td><td>コロイシ</td><td>コケダイブツ／ジョウヘキオー</td><td>訓練をやりこむ</td></tr>
+<tr><td>影ひっそり系</td><td>カゲポン</td><td>オボロヅキ</td><td>バトルでコインをためる</td></tr>
+</table>
+<p class="note">全120種は8系統×15種。進化の判定は決まった順番でチェックされ、最初に条件が全部そろった姿に進化します。</p></section>
+
+<section><h2>進化の流れ（草もふ系の例）</h2><div class="card">
+<p>モフタネ（幼体）→ ワタポン／クサボサ（成長期）→ ハナワタリ／ワタヨロイ／キノコモコ など（成体）→ ハルゴロモ／モコジョウサイ／ホウシダイコウ（最終進化）。同じ系統でも、お世話の仕方で3方向に分かれていきます。</p></div></section>
+
+<section><h2>よくある質問</h2><div class="card">
+<h3>課金で強さは買えますか？</h3><p>買えません。課金は広告オフ（¥400）と応援パック（¥800）だけです。</p>
+<h3>今すぐ遊べますか？</h3><p>Android版はクローズドテストで公開中です（テスター参加でプレイ可能）。iOS版は準備中です。</p></div></section>
+
+<aside style="margin-top:26px"><div style="border:1px solid #e3ddf2;background:#f7f5fc;border-radius:14px;padding:14px 18px;text-align:center;font-size:.92rem;color:#6b6480">🎬 プレイ動画は YouTube「<a href="https://www.youtube.com/@makichangames" style="color:#6d4fc2;font-weight:700">makichan games</a>」で公開中です</div></aside>
+</main>
+<footer>もふたま 攻略ガイド ― 公式ガイド<br>制作：makichan ／ <a href="../">アプリまとめトップへ</a></footer>
+</body></html>
