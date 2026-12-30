@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mackey-1011.github.io/makichan-apps-site/sitemap.xml
